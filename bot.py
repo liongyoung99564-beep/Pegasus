@@ -6,9 +6,9 @@ from telegram.ext import Application, CommandHandler, ContextTypes
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
-NAME = os.getenv("PRODUCT_NAME", "Pegasus")
-DESCRIPTION = os.getenv("PRODUCT_DESCRIPTION", "Our software, built to save you time.")
-URL = os.getenv("PRODUCT_URL", "https://github.com/liongyoung99564-beep/Pegasus")
+NAME = os.getenv("PRODUCT_NAME") or "Pegasus"
+DESCRIPTION = os.getenv("PRODUCT_DESCRIPTION") or "Our software, built to save you time."
+URL = os.getenv("PRODUCT_URL") or "https://github.com/liongyoung99564-beep/Pegasus"
 
 
 def keyboard() -> InlineKeyboardMarkup:
